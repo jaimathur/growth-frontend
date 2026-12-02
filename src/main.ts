@@ -137,7 +137,6 @@ function sidebarHtml() {
         <a class="sidebar-link" href="#transactions"><span>⇄</span> Transactions</a>
         <a class="sidebar-link" href="#budgets" id="budgetNav"><span>◷</span> Budgets <span class="ml-auto rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] text-indigo-600">Soon</span></a>
         <a class="sidebar-link" href="#reports" id="reportNav"><span>▤</span> Reports <span class="ml-auto rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] text-indigo-600">Soon</span></a>
-        <a class="sidebar-link${on('guide')}" href="#guide"${view === 'guide' ? ' aria-current="page"' : ''}><span>❖</span> How it was built</a>
       </nav>
       <div class="absolute bottom-6 left-5 right-5 rounded-2xl bg-indigo-50 p-4">
         <div class="mb-2 text-lg">💡</div><div class="text-sm font-bold text-slate-800">Small steps add up</div>
@@ -193,7 +192,6 @@ function render() {
     <main class="main-content ml-[245px] px-5 py-7 md:px-9 lg:px-10">
       <header class="mb-8 flex flex-wrap items-center justify-between gap-4">
         <div><div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Overview</div><h1 class="mt-1 text-2xl font-extrabold tracking-tight text-slate-900">${greeting()}! 👋</h1><p class="mt-1 text-sm text-slate-500">Here’s your financial snapshot for ${today.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}.</p></div>
-        <div class="flex items-center gap-3"><a href="#guide" class="ghost-btn min-[901px]:hidden">How it was built</a><div class="hidden text-right sm:block"><div class="text-sm font-bold text-slate-700">${escapeHtml(user.full_name)}</div><div class="text-xs text-slate-400">${escapeHtml(user.email)}</div></div><div class="grid h-10 w-10 place-items-center rounded-full bg-amber-100 font-bold text-amber-700">${escapeHtml(initials(user.full_name))}</div><button id="logoutBtn" class="ghost-btn">Sign out</button></div>
       </header>
 
       <section class="mb-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
